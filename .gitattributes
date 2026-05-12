@@ -1,0 +1,14 @@
+* text=auto
+*.java text diff=java
+*.ts text diff=typescript
+*.vue text
+*.sql text
+*.xml text
+*.yml text
+*.yaml text
+*.json text
+*.md text
+*.bat text eol=crlf
+*.sh text eol=lf
+*.png binary
+*.jpg binary
